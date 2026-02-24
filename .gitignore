@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+fastapi/
+*.pyc
+# (Add the name of your virtual environment folder here too, like venv/)
